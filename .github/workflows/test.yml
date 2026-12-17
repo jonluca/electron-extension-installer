@@ -11,7 +11,7 @@ jobs:
       - name: Use Node.js 26 and pnpm
         uses: pnpm/setup@v1
         with:
-          runtime: node@26.12.1
+          runtime: node@26.15.1
           cache: true
           install: false
 
